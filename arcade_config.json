@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "energy": {
+    "max": 100,
+    "regen_per_turn": 1,
+    "costs": {
+      "leek": 20,
+      "fishing": 15,
+      "bracelet": 10,
+      "example": 5
+    }
+  },
+  "gold": {
+    "initial": 0,
+    "exchange": {
+      "fishing_points_to_gold": 10,
+      "leek_profit_to_gold": 1,
+      "gold_to_fishing_points": 5,
+      "gold_to_leek_cash": 1
+    }
+  },
+  "session": {
+    "daily_max_turns": 300,
+    "overlimit_message": "🌙 今天玩得够多了（{turns}/{max} 回合）。休息一下，明天再战。",
+    "enabled": false
+  },
+  "trophies": [
+    {
+      "id": "old_man",
+      "name": "中年老登",
+      "icon": "🧓",
+      "desc": "钓鱼、炒股、盘串——三个都玩过，哪怕只是摸了一下。"
+    },
+    {
+      "id": "triple_crown",
+      "name": "三修大师",
+      "icon": "👑",
+      "desc": "三个游戏各玩至少 50 回合。你是真正的多边形战士。"
+    },
+    {
+      "id": "zen_trader",
+      "name": "佛系交易员",
+      "icon": "🧘",
+      "desc": "炒股焦虑爆表后切到盘串，盘到心境恢复。你没割肉，你盘串。"
+    },
+    {
+      "id": "gold_hoarder",
+      "name": "金币囤积者",
+      "icon": "💰",
+      "desc": "累计获得 1000 金币。钓鱼养股，股养盘串——钱自己会走路了。"
+    },
+    {
+      "id": "marathon",
+      "name": "肝帝",
+      "icon": "🏃",
+      "desc": "总回合数超过 5000。你在这里花的时间，比有些人上班还长。"
+    }
+  ]
+}

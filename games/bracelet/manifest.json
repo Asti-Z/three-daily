@@ -1,0 +1,15 @@
+{
+  "name": "bracelet",
+  "title": "盘串模拟器",
+  "icon": "📿",
+  "version": "2.2",
+  "module": "engine",
+  "desc": "一串新籽，慢慢养。盘/刷/放，等它玉化。五重包浆境，五种终局。",
+
+  "shared": {
+    "energy_cost": 10,
+    "free_commands": ["status", "look", "journal", "whispers", "help", "s", "l", "j", "ws", "h"],
+    "produces": [],
+    "consumes": ["gold"]
+  }
+}

@@ -107,4 +107,6 @@ three-daily 本质上是 [ai-game-framework](https://github.com/Asti-Z/ai-game-f
 
 ## 许可证
 
-MIT — 三个游戏各自 MIT 许可。钓鱼原版同样 MIT。
+**PolyForm Noncommercial 1.0.0** — 允许非商业用途（个人学习、研究、教育、娱乐），禁止商业使用。详见 [LICENSE](LICENSE)。
+
+如需商用授权，请联系作者。
